@@ -2,6 +2,7 @@ window.downloadTranslations = {
   "en": {
     "name": "English",
     "title": "Echo: Chapter One",
+    "intro": "It’s a rainy night in Auckland. Your friend Jamie texts you a photo from the bus stop on his way over to play video games. Reply to his messages, look for clues around the house, and check the security camera. When you hear a knock, will you open the door?",
     "build": "Playtest · Build 22",
     "language": "Language",
     "android": "Download for Android",
@@ -16,6 +17,7 @@ window.downloadTranslations = {
   "es": {
     "name": "Español",
     "title": "Echo: Capítulo 1",
+    "intro": "Llueve en Auckland. Tu amigo Jamie te manda una foto desde la parada de autobús. Viene a tu casa a jugar a videojuegos. Responde a sus mensajes, busca pistas en casa y mira la cámara de seguridad. Cuando llamen a la puerta, ¿abrirás?",
     "build": "Versión de prueba · Compilación 22",
     "language": "Idioma",
     "android": "Descargar para Android",
@@ -30,6 +32,7 @@ window.downloadTranslations = {
   "zh-Hans": {
     "name": "简体中文",
     "title": "《回声》第一章",
+    "intro": "奥克兰的一个雨夜，好友 Jamie 从公交站发来一张照片，说正赶来你家打游戏。你可以回消息、在屋里寻找线索，再看看门口的监控。敲门声响起时，你会开门吗？",
     "build": "试玩版 · 构建 22",
     "language": "语言",
     "android": "下载安卓版",
@@ -44,6 +47,7 @@ window.downloadTranslations = {
   "zh-Hant": {
     "name": "繁體中文",
     "title": "《回聲》第一章",
+    "intro": "奧克蘭的雨夜，好友 Jamie 從公車站傳來一張照片，說他正趕來你家打電動。你可以回訊息、在屋裡找線索，再看看門口的監視器。敲門聲響起時，你會開門嗎？",
     "build": "試玩版 · 組建版本 22",
     "language": "語言",
     "android": "下載 Android 版",
@@ -58,6 +62,7 @@ window.downloadTranslations = {
   "fr": {
     "name": "Français",
     "title": "Echo : Chapitre 1",
+    "intro": "Il pleut ce soir à Auckland. Ton ami Jamie t’envoie une photo de l’arrêt de bus. Il vient jouer aux jeux vidéo chez toi. Réponds à ses messages, cherche des indices dans la maison et regarde la caméra de surveillance. Quand on frappera à la porte, ouvriras-tu ?",
     "build": "Version de test · Build 22",
     "language": "Langue",
     "android": "Télécharger pour Android",
@@ -72,6 +77,7 @@ window.downloadTranslations = {
   "de": {
     "name": "Deutsch",
     "title": "Echo: Kapitel 1",
+    "intro": "Ein regnerischer Abend in Auckland. Dein Freund Jamie schickt dir ein Foto von der Bushaltestelle. Er ist auf dem Weg zu dir, um mit dir zu zocken. Antworte auf seine Nachrichten, such im Haus nach Hinweisen und schau auf das Bild der Überwachungskamera. Wenn es klopft, machst du auf?",
     "build": "Testversion · Build 22",
     "language": "Sprache",
     "android": "Für Android herunterladen",
@@ -86,6 +92,7 @@ window.downloadTranslations = {
   "pt-BR": {
     "name": "Português (Brasil)",
     "title": "Echo: Capítulo 1",
+    "intro": "É noite de chuva em Auckland. Seu amigo Jamie manda uma foto do ponto de ônibus. Ele está a caminho da sua casa para jogar videogame. Responda às mensagens, procure pistas pela casa e confira a câmera de segurança. Quando baterem à porta, você vai abrir?",
     "build": "Versão de teste · Compilação 22",
     "language": "Idioma",
     "android": "Baixar para Android",
@@ -100,6 +107,7 @@ window.downloadTranslations = {
   "ja": {
     "name": "日本語",
     "title": "Echo（回声）第1章",
+    "intro": "雨の降るオークランドの夜。友人のジェイミーから、バス停で撮った写真が届く。一緒にゲームをするため、こちらに向かっているらしい。メッセージを返し、家の中で手がかりを探し、玄関の防犯カメラを確かめよう。ノックが聞こえたら、あなたはドアを開ける？",
     "build": "体験版 · ビルド22",
     "language": "言語",
     "android": "Android 版をダウンロード",
@@ -114,6 +122,7 @@ window.downloadTranslations = {
   "ko": {
     "name": "한국어",
     "title": "Echo: 제1장",
+    "intro": "비 내리는 오클랜드의 밤, 친구 제이미가 버스 정류장에서 찍은 사진을 보내온다. 같이 게임을 하러 집에 오는 길이라고 한다. 메시지에 답하고 집 안에서 단서를 찾아보자. 현관 보안 카메라에는 무엇이 보일까? 노크 소리가 들리면 문을 열어 줄까?",
     "build": "체험판 · 빌드 22",
     "language": "언어",
     "android": "Android용 다운로드",
@@ -128,6 +137,7 @@ window.downloadTranslations = {
   "ar": {
     "name": "العربية",
     "title": "Echo: الفصل الأول",
+    "intro": "في ليلة ماطرة في أوكلاند، يرسل لك صديقك جيمي صورة من موقف الحافلات. إنه في طريقه إلى بيتك لتلعبا ألعاب الفيديو معًا. يمكنك الرد على رسائله والبحث عن أدلة في المنزل وتفقّد كاميرا المراقبة عند المدخل. حين تسمع طرقًا على الباب، هل ستفتحه؟",
     "build": "نسخة تجريبية · الإصدار 22",
     "language": "اللغة",
     "android": "تنزيل نسخة أندرويد",
@@ -142,6 +152,7 @@ window.downloadTranslations = {
   "hi": {
     "name": "हिन्दी",
     "title": "Echo: पहला अध्याय",
+    "intro": "ऑकलैंड में बारिश की रात है। तुम्हारा दोस्त जेमी बस स्टॉप से एक तस्वीर भेजता है। वह तुम्हारे साथ वीडियो गेम खेलने घर आ रहा है। उसके मैसेज का जवाब दो, घर में सुराग ढूँढो और दरवाज़े पर लगे कैमरे में देखो। जब दस्तक सुनाई देगी, तो क्या तुम दरवाज़ा खोलोगे?",
     "build": "परीक्षण संस्करण · बिल्ड 22",
     "language": "भाषा",
     "android": "Android के लिए डाउनलोड करें",
@@ -156,6 +167,7 @@ window.downloadTranslations = {
   "ru": {
     "name": "Русский",
     "title": "Echo: Глава 1",
+    "intro": "Дождливый вечер в Окленде. Твой друг Джейми присылает фото с автобусной остановки: он едет к тебе поиграть в видеоигры. Отвечай на сообщения, ищи подсказки в доме и проверяй камеру у входа. Когда в дверь постучат, откроешь?",
     "build": "Тестовая версия · Сборка 22",
     "language": "Язык",
     "android": "Скачать для Android",
