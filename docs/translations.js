@@ -1,5 +1,13 @@
 window.downloadTranslations = {
   "en": {
+    "screenshots": "Game screenshots",
+    "shotRoom": "Three knocks at the front door",
+    "shotChat": "Choose a reply to Jamie",
+    "shotPhoto": "Open a photo from the ferry terminal",
+    "shotCamera": "Check the front door camera",
+    "galleryClose": "Close",
+    "galleryPrev": "Previous screenshot",
+    "galleryNext": "Next screenshot",
     "name": "English",
     "title": "Echo: Chapter One",
     "intro": "It’s a rainy night in Auckland. Your friend Jamie texts you a photo from the bus stop on his way over to play video games. Reply to his messages, look for clues around the house, and check the security camera. When you hear a knock, will you open the door?",
@@ -15,6 +23,14 @@ window.downloadTranslations = {
     "mb": "MB"
   },
   "es": {
+    "screenshots": "Capturas del juego",
+    "shotRoom": "Tres golpes en la puerta",
+    "shotChat": "Elige qué responderle a Jamie",
+    "shotPhoto": "Mira de cerca una foto de la terminal de ferris",
+    "shotCamera": "Consulta la cámara de la entrada",
+    "galleryClose": "Cerrar",
+    "galleryPrev": "Captura anterior",
+    "galleryNext": "Captura siguiente",
     "name": "Español",
     "title": "Echo: Capítulo 1",
     "intro": "Llueve en Auckland. Tu amigo Jamie te manda una foto desde la parada de autobús. Viene a tu casa a jugar a videojuegos. Responde a sus mensajes, busca pistas en casa y mira la cámara de seguridad. Cuando llamen a la puerta, ¿abrirás?",
@@ -30,6 +46,14 @@ window.downloadTranslations = {
     "mb": "MB"
   },
   "zh-Hans": {
+    "screenshots": "游戏截图",
+    "shotRoom": "在客厅听见三下敲门声",
+    "shotChat": "选择如何回复 Jamie",
+    "shotPhoto": "放大群聊里的渡轮候船厅照片",
+    "shotCamera": "查看雨夜的前门监控",
+    "galleryClose": "关闭",
+    "galleryPrev": "上一张截图",
+    "galleryNext": "下一张截图",
     "name": "简体中文",
     "title": "《回声》第一章",
     "intro": "奥克兰的一个雨夜，好友 Jamie 从公交站发来一张照片，说正赶来你家打游戏。你可以回消息、在屋里寻找线索，再看看门口的监控。敲门声响起时，你会开门吗？",
@@ -45,6 +69,14 @@ window.downloadTranslations = {
     "mb": "MB"
   },
   "zh-Hant": {
+    "screenshots": "遊戲截圖",
+    "shotRoom": "在客廳聽見三聲敲門聲",
+    "shotChat": "選擇如何回覆 Jamie",
+    "shotPhoto": "放大群組裡的渡輪候船室照片",
+    "shotCamera": "查看雨夜的前門監視器",
+    "galleryClose": "關閉",
+    "galleryPrev": "上一張截圖",
+    "galleryNext": "下一張截圖",
     "name": "繁體中文",
     "title": "《回聲》第一章",
     "intro": "奧克蘭的雨夜，好友 Jamie 從公車站傳來一張照片，說他正趕來你家打電動。你可以回訊息、在屋裡找線索，再看看門口的監視器。敲門聲響起時，你會開門嗎？",
@@ -60,6 +92,14 @@ window.downloadTranslations = {
     "mb": "MB"
   },
   "fr": {
+    "screenshots": "Captures d’écran",
+    "shotRoom": "Trois coups à la porte d’entrée",
+    "shotChat": "Choisissez votre réponse à Jamie",
+    "shotPhoto": "Agrandissez une photo du terminal des ferries",
+    "shotCamera": "Consultez la caméra de l’entrée",
+    "galleryClose": "Fermer",
+    "galleryPrev": "Image précédente",
+    "galleryNext": "Image suivante",
     "name": "Français",
     "title": "Echo : Chapitre 1",
     "intro": "Il pleut ce soir à Auckland. Ton ami Jamie t’envoie une photo de l’arrêt de bus. Il vient jouer aux jeux vidéo chez toi. Réponds à ses messages, cherche des indices dans la maison et regarde la caméra de surveillance. Quand on frappera à la porte, ouvriras-tu ?",
@@ -75,6 +115,14 @@ window.downloadTranslations = {
     "mb": "Mo"
   },
   "de": {
+    "screenshots": "Spielszenen",
+    "shotRoom": "Dreimal klopft es an der Haustür",
+    "shotChat": "Wähle eine Antwort an Jamie",
+    "shotPhoto": "Sieh dir ein Foto vom Fährterminal genauer an",
+    "shotCamera": "Prüfe die Kamera an der Haustür",
+    "galleryClose": "Schließen",
+    "galleryPrev": "Vorheriges Bild",
+    "galleryNext": "Nächstes Bild",
     "name": "Deutsch",
     "title": "Echo: Kapitel 1",
     "intro": "Ein regnerischer Abend in Auckland. Dein Freund Jamie schickt dir ein Foto von der Bushaltestelle. Er ist auf dem Weg zu dir, um mit dir zu zocken. Antworte auf seine Nachrichten, such im Haus nach Hinweisen und schau auf das Bild der Überwachungskamera. Wenn es klopft, machst du auf?",
@@ -90,6 +138,14 @@ window.downloadTranslations = {
     "mb": "MB"
   },
   "pt-BR": {
+    "screenshots": "Imagens do jogo",
+    "shotRoom": "Três batidas na porta da frente",
+    "shotChat": "Escolha o que responder a Jamie",
+    "shotPhoto": "Amplie uma foto do terminal de balsas",
+    "shotCamera": "Confira a câmera da entrada",
+    "galleryClose": "Fechar",
+    "galleryPrev": "Imagem anterior",
+    "galleryNext": "Próxima imagem",
     "name": "Português (Brasil)",
     "title": "Echo: Capítulo 1",
     "intro": "É noite de chuva em Auckland. Seu amigo Jamie manda uma foto do ponto de ônibus. Ele está a caminho da sua casa para jogar videogame. Responda às mensagens, procure pistas pela casa e confira a câmera de segurança. Quando baterem à porta, você vai abrir?",
@@ -105,6 +161,14 @@ window.downloadTranslations = {
     "mb": "MB"
   },
   "ja": {
+    "screenshots": "ゲーム画面",
+    "shotRoom": "玄関を三度たたく音がリビングに響く",
+    "shotChat": "ジェイミーへの返信を選ぶ",
+    "shotPhoto": "フェリー乗り場の写真を拡大する",
+    "shotCamera": "玄関の防犯カメラを確認する",
+    "galleryClose": "閉じる",
+    "galleryPrev": "前の画像",
+    "galleryNext": "次の画像",
     "name": "日本語",
     "title": "Echo（回声）第1章",
     "intro": "雨の降るオークランドの夜。友人のジェイミーから、バス停で撮った写真が届く。一緒にゲームをするため、こちらに向かっているらしい。メッセージを返し、家の中で手がかりを探し、玄関の防犯カメラを確かめよう。ノックが聞こえたら、あなたはドアを開ける？",
@@ -120,6 +184,14 @@ window.downloadTranslations = {
     "mb": "MB"
   },
   "ko": {
+    "screenshots": "게임 화면",
+    "shotRoom": "거실에서 들려오는 세 번의 노크",
+    "shotChat": "제이미에게 보낼 답장 고르기",
+    "shotPhoto": "페리 터미널 사진 확대하기",
+    "shotCamera": "현관 보안 카메라 확인하기",
+    "galleryClose": "닫기",
+    "galleryPrev": "이전 화면",
+    "galleryNext": "다음 화면",
     "name": "한국어",
     "title": "Echo: 제1장",
     "intro": "비 내리는 오클랜드의 밤, 친구 제이미가 버스 정류장에서 찍은 사진을 보내온다. 같이 게임을 하러 집에 오는 길이라고 한다. 메시지에 답하고 집 안에서 단서를 찾아보자. 현관 보안 카메라에는 무엇이 보일까? 노크 소리가 들리면 문을 열어 줄까?",
@@ -135,6 +207,14 @@ window.downloadTranslations = {
     "mb": "MB"
   },
   "ar": {
+    "screenshots": "لقطات من اللعبة",
+    "shotRoom": "ثلاث طرقات على الباب الأمامي",
+    "shotChat": "اختر ردّك على جيمي",
+    "shotPhoto": "كبّر صورة من محطة العبّارات",
+    "shotCamera": "تفقّد كاميرا الباب الأمامي",
+    "galleryClose": "إغلاق",
+    "galleryPrev": "اللقطة السابقة",
+    "galleryNext": "اللقطة التالية",
     "name": "العربية",
     "title": "Echo: الفصل الأول",
     "intro": "في ليلة ماطرة في أوكلاند، يرسل لك صديقك جيمي صورة من موقف الحافلات. إنه في طريقه إلى بيتك لتلعبا ألعاب الفيديو معًا. يمكنك الرد على رسائله والبحث عن أدلة في المنزل وتفقّد كاميرا المراقبة عند المدخل. حين تسمع طرقًا على الباب، هل ستفتحه؟",
@@ -150,6 +230,14 @@ window.downloadTranslations = {
     "mb": "ميغابايت"
   },
   "hi": {
+    "screenshots": "गेम की झलकियाँ",
+    "shotRoom": "सामने के दरवाज़े पर तीन दस्तकें",
+    "shotChat": "जेमी को जवाब दें",
+    "shotPhoto": "फ़ेरी टर्मिनल की तस्वीर बड़ी करके देखें",
+    "shotCamera": "सामने के दरवाज़े का कैमरा देखें",
+    "galleryClose": "बंद करें",
+    "galleryPrev": "पिछली तस्वीर",
+    "galleryNext": "अगली तस्वीर",
     "name": "हिन्दी",
     "title": "Echo: पहला अध्याय",
     "intro": "ऑकलैंड में बारिश की रात है। तुम्हारा दोस्त जेमी बस स्टॉप से एक तस्वीर भेजता है। वह तुम्हारे साथ वीडियो गेम खेलने घर आ रहा है। उसके मैसेज का जवाब दो, घर में सुराग ढूँढो और दरवाज़े पर लगे कैमरे में देखो। जब दस्तक सुनाई देगी, तो क्या तुम दरवाज़ा खोलोगे?",
@@ -165,6 +253,14 @@ window.downloadTranslations = {
     "mb": "MB"
   },
   "ru": {
+    "screenshots": "Скриншоты игры",
+    "shotRoom": "Три стука во входную дверь",
+    "shotChat": "Выберите ответ Джейми",
+    "shotPhoto": "Рассмотрите фото с паромного терминала",
+    "shotCamera": "Посмотрите, что видно на камере у входа",
+    "galleryClose": "Закрыть",
+    "galleryPrev": "Предыдущий скриншот",
+    "galleryNext": "Следующий скриншот",
     "name": "Русский",
     "title": "Echo: Глава 1",
     "intro": "Дождливый вечер в Окленде. Твой друг Джейми присылает фото с автобусной остановки: он едет к тебе поиграть в видеоигры. Отвечай на сообщения, ищи подсказки в доме и проверяй камеру у входа. Когда в дверь постучат, откроешь?",

@@ -26,6 +26,14 @@
     root.dir = code === 'ar' ? 'rtl' : 'ltr';
     selector.value = code;
     for (const el of document.querySelectorAll('[data-text]')) el.textContent = t[el.dataset.text];
+    const shotLanguage = code.startsWith('zh-') ? 'zh' : 'en';
+    for (const link of document.querySelectorAll('a[data-shot]')) {
+      const image = link.querySelector('img');
+      const file = './screenshots/' + link.dataset.shot + '-' + shotLanguage + '.webp';
+      link.href = file;
+      image.src = file;
+      image.alt = document.getElementById(link.getAttribute('aria-labelledby')).textContent;
+    }
     for (const el of document.querySelectorAll('[data-size]')) {
       el.textContent = new Intl.NumberFormat(code).format(Number(el.dataset.size)) + ' ' + t.mb;
     }

@@ -9,3 +9,46 @@ footer{border:0;margin:32px 0 0;justify-content:flex-start;border-top:1px solid 
 html[dir=rtl] h1,html[lang=hi] h1{letter-spacing:normal}
 @media(max-width:620px){main{padding-top:32px}.platforms{grid-template-columns:1fr}article{padding:20px}.heading{margin-bottom:24px}.meta{margin-bottom:12px}.help{padding-bottom:16px}header{padding:16px 0}}
 .intro{max-width:62ch;margin:16px 0 0;color:var(--muted);font-size:1rem;line-height:1.65;text-wrap:pretty}
+#screenshots {
+  margin-block: 40px 24px;
+  scroll-margin: 16px;
+}
+.shots {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+.shots figure { margin: 0; min-width: 0; }
+.shots a { display: block; border-radius: 10px; cursor: zoom-in; }
+.shots img {
+  display: block;
+  width: 100%; height: auto;
+  border: 1px solid var(--border);
+  border-radius: inherit;
+}
+.shots a:hover img { border-color: var(--accent); }
+.shots figcaption { padding-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.45; }
+#shot-viewer {
+  box-sizing: border-box;
+  width: min(100% - 24px, 780px);
+  max-height: calc(100dvh - 16px);
+  padding: 12px;
+  border: 1px solid var(--border); border-radius: 12px;
+  background: var(--page); color: var(--text);
+}
+#shot-viewer::backdrop { background: rgb(4 10 14 / .9); }
+#shot-viewer form { display: flex; justify-content: flex-end; }
+#shot-viewer button {
+  min-height: 44px;
+  padding: 6px 12px;
+  font: inherit; font-size: 14px;
+  border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface); color: var(--text); cursor: pointer;
+}
+#shot-viewer button:hover { border-color: var(--accent); }
+#viewer-image { display: block; width: 100%; height: min(70dvh, 820px); object-fit: contain; margin-block: 8px; }
+#shot-caption { text-align: center; line-height: 1.4; }
+.viewer-controls { display: flex; justify-content: center; gap: 8px; margin-top: 10px; }
+@media(max-width:620px) { .shots { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px 12px; } }
+@media(max-height:480px) { #viewer-image { height: 46dvh; } }

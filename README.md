@@ -11,6 +11,15 @@
 
 Windows 用户请完整解压 ZIP，再运行 `EchoLoop.exe`。 / On Windows, extract the entire ZIP, then run `EchoLoop.exe`.
 
+### [游戏截图 · Screenshots · Capturas de pantalla](https://wenjielogic.github.io/EchoLoop-Player-Downloads/#screenshots)
+
+<p>
+  <a href="https://wenjielogic.github.io/EchoLoop-Player-Downloads/#screenshots"><img src="./docs/screenshots/room-en.webp" width="132" alt="客厅 / Living room"></a>
+  <a href="https://wenjielogic.github.io/EchoLoop-Player-Downloads/#screenshots"><img src="./docs/screenshots/chat-en.webp" width="132" alt="消息与回复 / Message choices"></a>
+  <a href="https://wenjielogic.github.io/EchoLoop-Player-Downloads/#screenshots"><img src="./docs/screenshots/photo-en.webp" width="132" alt="渡轮候船厅照片 / Ferry terminal photo"></a>
+  <a href="https://wenjielogic.github.io/EchoLoop-Player-Downloads/#screenshots"><img src="./docs/screenshots/camera-en.webp" width="132" alt="前门监控 / Front door camera"></a>
+</p>
+
 <details>
 <summary>SHA-256</summary>
 

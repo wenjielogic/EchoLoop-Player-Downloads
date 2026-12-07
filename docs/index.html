@@ -6,9 +6,10 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="Echo: Chapter One · Playtest build 22 for Android and Windows.">
   <title>Echo: Chapter One · Playtest 22</title>
-  <link href="./style.css?v=intro-1" rel="stylesheet">
-  <script defer src="./translations.js?v=intro-1"></script>
-  <script defer src="./app.js"></script>
+  <link href="./style.css?v=shots-1" rel="stylesheet">
+  <script defer src="./translations.js?v=shots-1"></script>
+  <script defer src="./app.js?v=shots-1"></script>
+  <script defer src="./gallery.js"></script>
 </head>
 <body>
   <a href="#downloads" class="skip" data-text="skip">Skip to downloads</a>
@@ -48,6 +49,44 @@
           <a class="download" href="https://github.com/wenjielogic/EchoLoop-Player-Downloads/releases/download/playtest-22/EchoLoop-Windows-x64-22.zip"><span data-text="windows">Download for Windows</span><span class="arrow" aria-hidden="true">↓</span></a>
         </article>
       </div>
+      <section id="screenshots" aria-labelledby="gallery-heading">
+        <h2 id="gallery-heading" data-text="screenshots">Game screenshots</h2>
+        <div class="shots">
+          <figure>
+            <a href="./screenshots/room-en.webp" data-shot="room" aria-labelledby="cap-room">
+              <img src="./screenshots/room-en.webp" width="780" height="1360" loading="lazy" alt="Three knocks at the front door">
+            </a>
+            <figcaption id="cap-room" data-text="shotRoom">Three knocks at the front door</figcaption>
+          </figure>
+          <figure>
+            <a href="./screenshots/chat-en.webp" data-shot="chat" aria-labelledby="cap-chat">
+              <img src="./screenshots/chat-en.webp" width="780" height="1360" loading="lazy" alt="Choose a reply to Jamie">
+            </a>
+            <figcaption id="cap-chat" data-text="shotChat">Choose a reply to Jamie</figcaption>
+          </figure>
+          <figure>
+            <a href="./screenshots/photo-en.webp" data-shot="photo" aria-labelledby="cap-photo">
+              <img src="./screenshots/photo-en.webp" width="780" height="1360" loading="lazy" alt="Open a photo from the ferry terminal">
+            </a>
+            <figcaption id="cap-photo" data-text="shotPhoto">Open a photo from the ferry terminal</figcaption>
+          </figure>
+          <figure>
+            <a href="./screenshots/camera-en.webp" data-shot="camera" aria-labelledby="cap-camera">
+              <img src="./screenshots/camera-en.webp" width="780" height="1360" loading="lazy" alt="Check the front door camera">
+            </a>
+            <figcaption id="cap-camera" data-text="shotCamera">Check the front door camera</figcaption>
+          </figure>
+        </div>
+      </section>
+      <dialog id="shot-viewer" aria-labelledby="shot-caption">
+        <form method="dialog"><button autofocus data-text="galleryClose">Close</button></form>
+        <img id="viewer-image" width="780" height="1360" alt="">
+        <p id="shot-caption" aria-live="polite"></p>
+        <div class="viewer-controls">
+          <button type="button" data-step="-1" data-text="galleryPrev">Previous screenshot</button>
+          <button type="button" data-step="1" data-text="galleryNext">Next screenshot</button>
+        </div>
+      </dialog>
       <details><summary><span data-text="checksums">File checksums</span> <bdi>· SHA-256</bdi></summary>
         <div class="digest" dir="ltr"><b>EchoLoop-Android-22.apk</b><code>7870786d97f15955ef8e43a7dc2245b540ff6d0c25b1b6dc4ec9d068b18d965b</code></div>
         <div class="digest" dir="ltr"><b>EchoLoop-Windows-x64-22.zip</b><code>1784396a1dc738ceeb2f24fd57fd552b802fe45d449ac1f7dd3809a3e194ea65</code></div>
