@@ -43,7 +43,7 @@
         img.alt = link.dataset.label = group === 'game' ? t[key] : t.items[Number(key)-1];
       }
     }
-    document.getElementById('start').href = './play/?lang=' + gameLang;
+    document.getElementById('start').href = './play/?lang=' + gameLang + '&v=39';
     const press = document.getElementById('press'), asset = window.echoPress[artLang];
     press.href = asset.url;
     press.querySelector('[data-size]').dataset.size = asset.size;
